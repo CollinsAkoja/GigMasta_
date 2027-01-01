@@ -5,6 +5,14 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/admin",
+      "destination": "https://gig-masta.vercel.app/"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "https://gig-masta.vercel.app/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
