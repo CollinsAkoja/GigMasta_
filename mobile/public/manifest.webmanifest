@@ -1,0 +1,17 @@
+{
+  "name": "GIGMASTA",
+  "short_name": "GIGMASTA",
+  "description": "Your Talent. Your Stage. Your Next Gig.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F3EA",
+  "theme_color": "#151A20",
+  "icons": [
+    {
+      "src": "/assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
